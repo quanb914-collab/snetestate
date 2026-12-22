@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tin tức – SnetEstate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Snet<span>Estate</span></a>
+      <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="du-an.html">Dịch vụ &amp; Dự án</a></li>
+          <li><a class="is-active" href="tin-tuc.html">Tin tức</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-accent header-cta" href="lien-he.html">Liên hệ tư vấn</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Góc nhìn về không gian sống</h1>
+        <p>Thị trường bất động sản, kiến trúc và xu hướng nội thất.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Bài viết nổi bật</h2>
+        <div class="filter-bar" data-filter-group=".news-item">
+          <button class="filter-btn is-active" data-filter="all" type="button">Tất cả</button>
+          <button class="filter-btn" data-filter="thi-truong" type="button">Thị trường</button>
+          <button class="filter-btn" data-filter="kien-truc" type="button">Kiến trúc</button>
+          <button class="filter-btn" data-filter="noi-that" type="button">Nội thất</button>
+        </div>
+
+        <article class="card news-item" data-category="kien-truc" style="margin-bottom:40px">
+          <div class="split" style="gap:0">
+            <div class="card-media" style="aspect-ratio:16/10"><img src="assets/img/lakeview.jpg" alt="Thiết kế biệt thự cho khí hậu nhiệt đới" /></div>
+            <div class="card-body" style="padding:28px;justify-content:center">
+              <div class="card-meta">Kiến trúc · 20/12/2026</div>
+              <h3 class="card-title" style="font-size:1.55rem">Thiết kế biệt thự cho khí hậu nhiệt đới</h3>
+              <p class="card-text">Hướng nhà, thông gió và bóng đổ quyết định sự dễ chịu hơn những chi tiết trang trí.</p>
+              <button class="card-link" type="button" data-detail-title="Thiết kế biệt thự cho khí hậu nhiệt đới" data-detail-meta="Kiến trúc · 20/12/2026" data-detail-body="Một ngôi nhà mát không chỉ nhờ máy lạnh. Chọn hướng đón gió, dùng bóng đổ làm vật liệu và bố trí mảng xanh hợp lý giúp giảm nhiệt từ bản vẽ đầu tiên.">Đọc bài viết</button>
+            </div>
+          </div>
+        </article>
+
+        <h2 class="section-title">Bài viết mới</h2>
+        <div class="grid-4">
+          <article class="card news-item" data-category="thi-truong">
+            <div class="card-media"><img src="assets/img/aurora.jpg" alt="" /></div>
+            <div class="card-body">
+              <div class="card-meta">Thị trường · 18/12/2026</div>
+              <h3 class="card-title">Căn hộ cao cấp: người mua quan tâm gì?</h3>
+              <p class="card-text">Pháp lý, tiến độ và chi phí vận hành là ba điều nên kiểm tra trước.</p>
+              <button class="card-link" type="button" data-detail-title="Căn hộ cao cấp: người mua quan tâm gì?" data-detail-meta="Thị trường · 18/12/2026" data-detail-body="Kiểm tra hợp đồng mua bán, uy tín chủ đầu tư, mật độ thang máy và phí dịch vụ hàng tháng trước khi xuống tiền.">Đọc bài viết</button>
+            </div>
+          </article>
+          <article class="card news-item" data-category="kien-truc">
+            <div class="card-media"><img src="assets/img/maison.jpg" alt="" /></div>
+            <div class="card-body">
+              <div class="card-meta">Kiến trúc · 12/12/2026</div>
+              <h3 class="card-title">Nhà phố đón sáng nhờ giếng trời</h3>
+              <p class="card-text">Cách tổ chức khoảng rỗng giúp nhà hẹp vẫn thoáng.</p>
+              <button class="card-link" type="button" data-detail-title="Nhà phố đón sáng nhờ giếng trời" data-detail-meta="Kiến trúc · 12/12/2026" data-detail-body="Kết hợp giếng trời giữa nhà với khe thông gió tầng mái giúp ánh sáng lan đều mà không gây chói gắt.">Đọc bài viết</button>
+            </div>
+          </article>
+          <article class="card news-item" data-category="noi-that">
+            <div class="card-media"><img src="assets/img/indochine.jpg" alt="" /></div>
+            <div class="card-body">
+              <div class="card-meta">Nội thất · 05/12/2026</div>
+              <h3 class="card-title">Chất liệu tự nhiên trong không gian sống</h3>
+              <p class="card-text">Gỗ, đá và vải lanh tạo cảm giác ấm và bền theo thời gian.</p>
+              <button class="card-link" type="button" data-detail-title="Chất liệu tự nhiên trong không gian sống" data-detail-meta="Nội thất · 05/12/2026" data-detail-body="Ưu tiên bề mặt hoàn thiện dễ vệ sinh, chống ẩm và giữ màu ổn định qua nhiều năm sử dụng.">Đọc bài viết</button>
+            </div>
+          </article>
+          <article class="card news-item" data-category="kien-truc">
+            <div class="card-media"><img src="assets/img/dalat.jpg" alt="" /></div>
+            <div class="card-body">
+              <div class="card-meta">Kiến trúc · 28/11/2026</div>
+              <h3 class="card-title">Biệt thự nhiệt đới: mái đua và hiên sâu</h3>
+              <p class="card-text">Giảm nắng gắt, che mưa tạt mà vẫn giữ tầm nhìn.</p>
+              <button class="card-link" type="button" data-detail-title="Biệt thự nhiệt đới: mái đua và hiên sâu" data-detail-meta="Kiến trúc · 28/11/2026" data-detail-body="Hiên sâu đóng vai trò vùng đệm nhiệt giữa sân vườn và phòng khách, giúp giảm tải điều hòa.">Đọc bài viết</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="tu-van">
+      <div class="container consult-grid">
+        <div>
+          <h2 class="section-title">Bắt đầu từ một cuộc trò chuyện</h2>
+          <p class="section-lead">Chia sẻ nhu cầu của bạn. Chuyên viên SnetEstate sẽ liên hệ trong một ngày làm việc.</p>
+        </div>
+        <form class="form-card consult-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field"><label>Họ và tên</label><input name="fullname" placeholder="Nguyễn Minh Anh" required /></div>
+            <div class="form-field"><label>Số điện thoại</label><input name="phone" placeholder="0383.697.284" required /></div>
+            <div class="form-field"><label>Email</label><input name="email" type="email" placeholder="ban@email.com" /></div>
+            <div class="form-field">
+              <label>Nhu cầu</label>
+              <select name="demand">
+                <option>Mua hoặc đầu tư bất động sản</option>
+                <option>Thiết kế kiến trúc</option>
+                <option>Thiết kế &amp; thi công nội thất</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full"><label>Nội dung</label><textarea name="note" rows="4" placeholder="Khu vực, diện tích, ngân sách dự kiến..."></textarea></div>
+          </div>
+          <button class="btn btn-accent" type="submit" style="margin-top:16px">Gửi yêu cầu tư vấn</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="color:#fff">Snet<span>Estate</span></div>
+        <p class="card-text" style="color:rgba(255,255,255,0.72)">
+          Bất động sản, kiến trúc và thiết kế nội thất. © 2026 SnetEstate – <a href="https://snettech.com" target="_blank" rel="noopener">Snettech</a>.
+        </p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Khám phá</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="du-an.html">Dịch vụ &amp; Dự án</a></li>
+          <li><a href="tin-tuc.html">Tin tức</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Dịch vụ</h3>
+        <ul class="footer-links">
+          <li>Tư vấn bất động sản</li>
+          <li>Thiết kế kiến trúc</li>
+          <li>Thiết kế nội thất</li>
+          <li>Thi công hoàn thiện</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Liên hệ</h3>
+        <ul class="footer-links">
+          <li>Tầng 1, V11-B09, KĐT mới An Hưng, Dương Nội, Hà Đông, Hà Nội</li>
+          <li>0383.697.284</li>
+          <li>vp.snettech@gmail.com</li>
+          <li><a href="https://facebook.com/snettech" target="_blank" rel="noopener">facebook.com/snettech</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="detail-dialog" id="detailModal">
+    <div id="modalMeta" class="card-meta"></div>
+    <h3 id="modalTitle" class="card-title" style="margin:6px 0 10px"></h3>
+    <p id="modalBody" class="card-text"></p>
+    <button class="btn btn-outline" id="closeModal" type="button" style="margin-top:18px">Đóng</button>
+  </dialog>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dịch vụ &amp; Dự án – SnetEstate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Snet<span>Estate</span></a>
+      <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="site-nav"><ul class="nav-list"><li><a href="index.html">Trang chủ</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a class="is-active" href="du-an.html">Dịch vụ &amp; Dự án</a></li><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="lien-he.html">Liên hệ</a></li></ul></nav>
+      <a class="btn btn-accent header-cta" href="lien-he.html">Liên hệ tư vấn</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero"><div class="container hero-content"><h1>Dịch vụ và dự án</h1><p>Giải pháp đồng bộ cho bất động sản, kiến trúc và nội thất.</p></div></section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <h2 class="section-title">Danh sách dự án</h2>
+        <div class="filter-bar" data-filter-group=".project-item">
+          <button class="filter-btn is-active" data-filter="all" type="button">Tất cả</button>
+          <button class="filter-btn" data-filter="can-ho" type="button">Căn hộ</button>
+          <button class="filter-btn" data-filter="biet-thu" type="button">Biệt thự</button>
+          <button class="filter-btn" data-filter="nha-pho" type="button">Nhà phố</button>
+          <button class="filter-btn" data-filter="kien-truc" type="button">Kiến trúc</button>
+          <button class="filter-btn" data-filter="noi-that" type="button">Nội thất</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-item" data-category="can-ho"><div class="card-media"><img src="assets/img/aurora.jpg" alt="Aurora Sky Residence" /></div><div class="card-body"><div class="card-meta">Căn hộ · Thủ Thiêm, TP.HCM</div><h3 class="card-title">Aurora Sky Residence</h3><p class="card-text">Căn hộ 2–4 phòng ngủ, tầm nhìn sông và công viên.</p><button class="card-link" type="button" data-detail-title="Aurora Sky Residence" data-detail-meta="Căn hộ · Thủ Thiêm, TP.HCM" data-detail-body="Diện tích 82–165 m², pháp lý rõ ràng.">Xem chi tiết dự án</button></div></article>
+          <article class="card project-item" data-category="biet-thu"><div class="card-media"><img src="assets/img/lakeview.jpg" alt="Lakeview Villa" /></div><div class="card-body"><div class="card-meta">Biệt thự · Tây Hồ, Hà Nội</div><h3 class="card-title">Lakeview Villa</h3><p class="card-text">Biệt thự ven hồ với sân vườn và bể bơi riêng.</p><button class="card-link" type="button" data-detail-title="Lakeview Villa" data-detail-meta="Biệt thự · Tây Hồ, Hà Nội" data-detail-body="Khuôn viên 420 m², thiết kế tối ưu ánh sáng.">Xem chi tiết dự án</button></div></article>
+          <article class="card project-item" data-category="nha-pho"><div class="card-media"><img src="assets/img/maison.jpg" alt="Maison Phố Cổ" /></div><div class="card-body"><div class="card-meta">Nhà phố · Hải Châu, Đà Nẵng</div><h3 class="card-title">Maison Phố Cổ</h3><p class="card-text">Nhà phố thương mại kết hợp không gian ở và kinh doanh.</p><button class="card-link" type="button" data-detail-title="Maison Phố Cổ" data-detail-meta="Nhà phố · Hải Châu, Đà Nẵng" data-detail-body="Tối ưu mặt tiền thương mại và khu sinh hoạt riêng.">Xem chi tiết dự án</button></div></article>
+          <article class="card project-item" data-category="kien-truc"><div class="card-media"><img src="assets/img/dalat.jpg" alt="Nhà Vườn Đà Lạt" /></div><div class="card-body"><div class="card-meta">Kiến trúc · Phường 4, Đà Lạt</div><h3 class="card-title">Nhà Vườn Đà Lạt</h3><p class="card-text">Kiến trúc mái phẳng, mở rộng đón sáng và cảnh quan.</p><button class="card-link" type="button" data-detail-title="Nhà Vườn Đà Lạt" data-detail-meta="Kiến trúc · Đà Lạt" data-detail-body="Kết cấu bê tông trần kết hợp gỗ ấm và kính lớn.">Xem chi tiết dự án</button></div></article>
+          <article class="card project-item" data-category="noi-that"><div class="card-media"><img src="assets/img/indochine.jpg" alt="Penthouse Indochine" /></div><div class="card-body"><div class="card-meta">Nội thất · Ba Đình, Hà Nội</div><h3 class="card-title">Penthouse Indochine</h3><p class="card-text">Nội thất Đông Dương đương đại với gỗ và đồng.</p><button class="card-link" type="button" data-detail-title="Penthouse Indochine" data-detail-meta="Nội thất · Ba Đình, Hà Nội" data-detail-body="Không gian 240 m², vách nan gỗ và đá tự nhiên.">Xem chi tiết dự án</button></div></article>
+          <article class="card project-item" data-category="noi-that"><div class="card-media card-media--bw"><img src="assets/img/bw-loft.jpg" alt="The Monochrome Loft" /></div><div class="card-body"><div class="card-meta">Nội thất · Quận 2, TP.HCM</div><h3 class="card-title">The Monochrome Loft</h3><p class="card-text">Phòng khách đen trắng, tối giản và ấm áp.</p><button class="card-link" type="button" data-detail-title="The Monochrome Loft" data-detail-meta="Nội thất · Quận 2, TP.HCM" data-detail-body="Bố cục mở, tương phản đen trắng sắc nét kết hợp ánh sáng gián tiếp.">Xem chi tiết dự án</button></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="color:#fff">Snet<span>Estate</span></div>
+        <p class="card-text" style="color:rgba(255,255,255,0.72)">
+          Bất động sản, kiến trúc và thiết kế nội thất. © 2026 SnetEstate – <a href="https://snettech.com" target="_blank" rel="noopener">Snettech</a>.
+        </p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Khám phá</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="du-an.html">Dịch vụ &amp; Dự án</a></li>
+          <li><a href="tin-tuc.html">Tin tức</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Dịch vụ</h3>
+        <ul class="footer-links">
+          <li>Tư vấn bất động sản</li>
+          <li>Thiết kế kiến trúc</li>
+          <li>Thiết kế nội thất</li>
+          <li>Thi công hoàn thiện</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Liên hệ</h3>
+        <ul class="footer-links">
+          <li>Tầng 1, V11-B09, KĐT mới An Hưng, Dương Nội, Hà Đông, Hà Nội</li>
+          <li>0383.697.284</li>
+          <li>vp.snettech@gmail.com</li>
+          <li><a href="https://facebook.com/snettech" target="_blank" rel="noopener">facebook.com/snettech</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="detail-dialog" id="detailModal">
+    <div id="modalMeta" class="card-meta"></div>
+    <h3 id="modalTitle" class="card-title" style="margin:6px 0 10px"></h3>
+    <p id="modalBody" class="card-text"></p>
+    <button class="btn btn-outline" id="closeModal" type="button" style="margin-top:18px">Đóng</button>
+  </dialog>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
