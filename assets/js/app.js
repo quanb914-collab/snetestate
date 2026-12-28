@@ -80,12 +80,21 @@
 
   const setFieldError = (input, msg) => {
     if (!input) return;
-    const wrap = input.closest(".field");
+    const wrap =
+      input.closest(".field, .form-group, .form-field, .input-group") ||
+      (input.parentElement?.tagName === "LABEL" ? input.parentElement : null) ||
+      input.parentElement;
+
+    input.style.borderColor = msg ? "#dc2626" : "";
+    input.style.background = msg ? "#fef2f2" : "";
+
     if (!wrap) return;
     let err = wrap.querySelector(".field-error");
     if (!err) {
       err = document.createElement("span");
       err.className = "field-error";
+      err.style.display = "block";
+      err.style.marginTop = "4px";
       wrap.appendChild(err);
     }
     wrap.classList.toggle("error", Boolean(msg));
