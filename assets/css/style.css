@@ -330,3 +330,7 @@ dialog::backdrop { background: rgba(13, 28, 50, 0.65); }
   color: var(--muted);
   font-size: 14px;
 }
+.project-item[hidden],
+.card[hidden] {
+  display: none !important;
+}
